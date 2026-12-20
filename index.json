@@ -1,0 +1,32 @@
+{
+  "builds": [
+    {
+      "kind": "nightly",
+      "channel": "nightly",
+      "pr": null,
+      "branch": null,
+      "folder": "nightly",
+      "title": "main",
+      "version": "4.0.1.37",
+      "sha": "b2acef15037216102ab26ea18f7ae659f23988b4",
+      "run": 37,
+      "built_at": "2026-12-20T08:42:24Z",
+      "platform": "v4-time64",
+      "size": 8520489
+    },
+    {
+      "kind": "pr",
+      "channel": "pr:878",
+      "pr": 878,
+      "branch": null,
+      "folder": "pr/878",
+      "title": "fix(kernel6): set DESC_EOM only on the last TX DMA descriptor (#869)",
+      "version": "4.0.1.38",
+      "sha": "f30ebe4a2e480ebe9011c069bbd803eed2e21a91",
+      "run": 38,
+      "built_at": "2026-12-20T17:37:20Z",
+      "platform": "v4-time64",
+      "size": 8611310
+    }
+  ]
+}

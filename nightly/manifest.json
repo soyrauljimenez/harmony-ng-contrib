@@ -1,0 +1,56 @@
+{
+  "version": "4.0.1.37",
+  "ota_installable": true,
+  "platform": "v4-time64",
+  "dev": {
+    "channel": "nightly",
+    "kind": "nightly",
+    "pr": null,
+    "branch": null,
+    "sha": "b2acef15037216102ab26ea18f7ae659f23988b4",
+    "run": 37,
+    "built_at": "2026-12-20T08:42:24Z"
+  },
+  "files": {
+    "hub_ota.tar.gz": {
+      "size": 2452038,
+      "md5": "f173f8596cd9a6d369ea8c1406e1c797",
+      "sha256": "148b2a6bf1fb4ba1b0d0c4919f7f5c96bde1c7231e0e0cb10cf01b18e68a558f"
+    },
+    "bin/arm/remote_ui.ota.gz": {
+      "size": 254018,
+      "md5": "10e110a412ae2d57259a52a73d45da18",
+      "sha256": "4f09bd1d809e030fae57657d2e7202b413b6a5ad9cd036c6f748531d95cea666"
+    },
+    "bin/arm/remote_ui-shared.ota.gz": {
+      "size": 187226,
+      "md5": "5a01a5fe3fa7df1713069b51a9c787bc",
+      "sha256": "3abd595a9dcf05bb2e6c79abe6362edf7c248fbcef35adfa8dbb1252cc4bf135"
+    },
+    "kernel6/harmony-hub-flash.uImage": {
+      "size": 1473355,
+      "md5": "54dad4c46d231d1e4e5525818ab8cf5d",
+      "sha256": "5f8ae2561d5ae5ff3d45cbe35291559c84806cb7165ea564eee31e6351e4d4da"
+    },
+    "kernel6/harmony-hub-rootfs.sqfs": {
+      "size": 2781184,
+      "md5": "f30dbb85d077fc8b4c943d08fed3e13f",
+      "sha256": "d9c52356a7fa5e28ffbe93a738d13e8f4b7e938dbfa03afd5353c63c6d23c989"
+    },
+    "kernel6/pkg/usb-storage.tar.gz": {
+      "size": 753253,
+      "md5": "6e5287d40df7e8aee5dec641eabd2a75",
+      "sha256": "78f84c7226b82cda553bdb6a6b5fcdd61d657dde87876bd27ec534cd032b2ca9"
+    },
+    "kernel6/pkg/usb-wifi.tar.gz": {
+      "size": 616994,
+      "md5": "b3daba3b924101027e284314e184b35c",
+      "sha256": "36e55d797e566f6380260a8f6f28854f990c9c5763d50111e8ead4ca53f82ea8"
+    },
+    "kernel6/kbuild-id": {
+      "size": 17,
+      "md5": "0b2c2ebf26544b8e8f95a955709b9304",
+      "sha256": "81278a187d79a4deb600f461069c9301cd6a714be8e4b73ed8a2953c1fb3169c"
+    }
+  }
+}
